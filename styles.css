@@ -1,0 +1,20 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.header {
+    font-weight: bolder;
+}
+
+.subheader {
+    font-size: medium;
+}
+
+ul {
+    list-style: none;
+}
